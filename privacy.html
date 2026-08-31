@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy &middot; MCP Google Docs</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="./">Home</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Service</a></nav>
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated 31 August 2026</p>
+
+<p>MCP Google Docs ("the software") is a personal, self-hosted tool. It is
+installed and run by an individual on their own computer, and it accesses only
+that same individual's Google account. This policy describes what it does with
+that data.</p>
+
+<h2>Who operates it</h2>
+<p>The software is operated by the individual who installed it. There is no
+company, no hosted service, and no third party operating it on anyone's behalf.
+It is not offered to the public and has no other users.</p>
+
+<h2>What it accesses</h2>
+<p>With the operator's explicit OAuth consent, the software requests these Google
+API scopes:</p>
+<ul>
+  <li><code>auth/documents</code> &mdash; read and edit the operator's Google Docs</li>
+  <li><code>auth/drive</code> and <code>auth/drive.readonly</code> &mdash; list and
+      open files in the operator's Google Drive, so documents can be found by name</li>
+</ul>
+<p>It accesses only the account that granted consent. It cannot reach anyone
+else's Google account.</p>
+
+<h2>Where the data goes</h2>
+<p>The software runs entirely on the operator's own machine. Document content is
+fetched from Google's APIs, used to answer the operator's request, and not
+retained afterwards. Specifically:</p>
+<ul>
+  <li>No content is sent to any server operated by the author of this software</li>
+  <li>No content is sold, shared, or disclosed to any third party</li>
+  <li>No analytics, telemetry, tracking, or usage reporting exists in the software</li>
+  <li>No database or copy of the operator's documents is created</li>
+</ul>
+<p>Document content is, by design, passed to whichever AI assistant the operator
+has connected the software to, because that is the purpose of the tool. That
+assistant's own provider handles the content under its own privacy terms.</p>
+
+<h2>Credentials</h2>
+<p>OAuth tokens are written to files on the operator's own computer
+(<code>token.json</code>) with owner-only permissions, and are used solely to
+authenticate to Google. They are never transmitted anywhere except to Google's
+own token endpoint.</p>
+
+<h2>Retention and deletion</h2>
+<p>The software stores no user data beyond the local OAuth token. Deleting the
+token file, or revoking access at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>,
+immediately and permanently ends the software's access.</p>
+
+<h2>Children</h2>
+<p>The software is not directed at children and is not made available to the
+public at all.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the revised version will be published at this address
+with an updated date.</p>
+
+<footer>Questions: <a href="mailto:edmcmanwich@gmail.com">edmcmanwich@gmail.com</a></footer>
+</main></body></html>
